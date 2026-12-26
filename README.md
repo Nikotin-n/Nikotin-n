@@ -1,20 +1,20 @@
+# Hi, I'm Nervix 
 
-# 👋 Hi, I'm Nikotin 🇺🇦
+**Cybersecurity | OSINT | Python**
 
-🛡️ **Cybersecurity | Ethical Hacking | Python | OSINT**  
-I am a cybersecurity student from Ukraine with **1 year and 1 month** of hands-on experience in practical learning, web security, ethical hacking, open-source intelligence (OSINT), and Python automation.
+I am a cybersecurity enthusiast from Ukraine with over a year of hands-on experience in web security, open-source intelligence (OSINT), and Python scripting.
 
----
+### What I Do
 
-### 🎯 Core Focus Areas
-- 🛡️ **Cybersecurity & Ethical Hacking:** Web application security, vulnerability research, and practical hands-on labs.
-- 🔍 **OSINT (Open Source Intelligence):** Open-source data collection, digital investigations, and information gathering.
-- 🐍 **Python:** Writing scripts to automate security tasks, reconnaissance, and data processing.
+* **Web Security:** Identifying vulnerabilities in websites and helping remediate them to improve overall security.
+* **OSINT:** Open-source research, information gathering, and digital investigations across the web.
+* **Python:** Writing scripts for automation and supporting security and OSINT workflows.
 
----
+### Projects
 
-### 🌐 Learning Platforms
-- 🎯 **TryHackMe:** [Nikotinn Profile](https://tryhackme.com/p/Nikotinn) *(Active practitioner)*
+All of my public write-ups, case studies, and tools are available directly in the repositories on this GitHub profile.
 
----
-> ⚠️ *Disclaimer: All materials and research in this profile are strictly for educational and ethical security research purposes.*
+### Contact
+
+* **Telegram:** [@gmailnervix]
+
